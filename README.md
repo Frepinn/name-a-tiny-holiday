@@ -23,6 +23,10 @@ Pocket Lint Appreciation Day: empty every coat pocket, line up the receipts and 
 
 Everyone has coat pockets full of receipts and crumbs. The holiday turns that tiny mess into a small ceremony — line it all up and thank it for carrying your year in miniature — which is specific, warm, and easy to picture doing today.
 
+## How to celebrate
+
+Pick the coat you wore most this year. Empty every pocket onto a table, sort the receipts by month, keep one crumb-sized souvenir, and bin the rest with thanks. Two minutes, no purchases, and the coat goes back on the hook lighter than it came off.
+
 `main.py` 把主稿写到 `/output/entry.txt`。
 
 ---

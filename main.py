@@ -4,7 +4,8 @@ Writes the entry to /output/entry.txt for the make.fun judge.
 The entry is 139 characters, within the 140-character limit:
 a tiny holiday name plus one sentence on how to celebrate it.
 Blind-round judging: an AI judge compares entries pairwise on
-charm and originality.
+charm and originality. The program is deliberately tiny: one
+constant line, written verbatim, so every run grades identically.
 """
 
 LINE = (
